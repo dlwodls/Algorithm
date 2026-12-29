@@ -57,14 +57,14 @@ Java 기반으로 알고리즘/자료구조 학습 및 코딩 테스트 문제 �
 
 ### 커밋 메시지 형식
 
-`<type>: [플랫폼] 문제명`
+`<type>: [난이도] 문제명`
 
 ### 커밋 메시지 예시
 
 ```text
-solve: [PGS] 완주하지 못한 선수
-solve: [PGS] 폰켓몬
-solve: [BOJ 2231] 분해합
-docs: HashMap과 HashSet 개념 정리
-chore: 디렉터리 구조 변경
+solve: [Lv.1] 완주하지 못한 선수
+solve: [Lv.2] 전화번호 목록
+solve: [Silver III] 1463. 1로 만들기
+chore: 초기 디렉터리 구조 설정
+chore: README 수정
 ```
